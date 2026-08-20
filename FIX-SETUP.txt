@@ -1,0 +1,7 @@
+Database setup was corrected.
+If you already ran the old setup.sql and it stopped at the substitution quiz error, reset the demo database before rerunning:
+sudo mysql -e "DROP DATABASE IF EXISTS hsml_earn_full;"
+sudo mysql < database/setup.sql
+Then:
+php setup.php
+php -S localhost:8083 -t public
